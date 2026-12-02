@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senamora - Suas Preferências</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="etapa-container">
+        <header class="topo-etapa">
+            <a href="identidade.html" class="btn-seta">
+                <img src="seta-voltar.png" alt="Voltar">
+            </a>
+            <div class="logo-topo">
+                <img src="logo-senamora.png" alt="Logo Senamora">
+            </div>
+        </header>
+
+        <div class="progresso-info">
+            <span>ETAPA 4 de 5 — Você está quase lá, falta muito pouco!</span>
+            <div class="barra-progresso">
+                <div class="progresso-atual" style="width: 80%;"></div>
+            </div>
+        </div>
+
+        <h1>O que você está buscando?</h1>
+
+        <form id="form-buscando">
+            <div class="campo-pergunta">
+                <label for="select-objetivo">O que você busca hoje?</label>
+                <select id="select-objetivo" name="objetivo">
+                    <option value="">Selecione uma opção</option>
+                    <option value="Relacionamento sério">Relacionamento sério</option>
+                    <option value="Algo casual">Algo casual</option>
+                    <option value="Novas amizades">Novas amizades</option>
+                    <option value="Ainda não sei">Ainda não sei</option>
+                </select>
+            </div>
+
+            <div class="campo-pergunta">
+                <label for="select-interesse">Tenho interesse em conhecer:</label>
+                <select id="select-interesse" name="interesse">
+                    <option value="">Selecione quem você quer ver</option>
+                    <option value="Homens">Homens</option>
+                    <option value="Mulheres">Mulheres</option>
+                    <option value="Pessoas não-binárias">Pessoas não-binárias</option>
+                    <option value="Todos">Todos</option>
+                </select>
+            </div>
+
+            <div class="campo-pergunta">
+                <label>Qual idade você prefere encontrar?</label>
+                <div class="faixa-idade">
+                    <input type="number" id="idade-min" min="18" max="100" value="18" placeholder="Mínima">
+                    <span>até</span>
+                    <input type="number" id="idade-max" min="18" max="100" value="30" placeholder="Máxima">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-proximo">Próximo</button>
+        </form>
+    </main>
+
+    <script src="perguntas.js"></script>
+</body>
+</html>

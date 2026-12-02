@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cadastro de usuário na plataforma Senamora">
+    <meta name="author" content="Julia Karol - VaiNaFe">
+
+    <title>Senamora - Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="cadastro-container">
+        <h1>Cadastrar-se</h1>
+        <p>Preencha os campos abaixo para criar sua conta.</p>
+
+        <form action="/cadastrar" method="post" id="form-cadastro">
+            <div class="input-nome">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Informe seu nome" required>
+            </div>
+
+            <div class="input-email">
+                <label for="email">Email:</label>
+                <div class="grupo-email-verificar">
+                    <input type="email" id="email" name="email" placeholder="Informe seu email" required>
+                    <button type="button" id="btn-verificar-email">Verificar</button>
+                </div>
+                <small id="status-email" class="texto-ajuda"></small>
+            </div>
+
+            <div class="input-senha">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" placeholder="Informe sua senha" minlength="6" required>
+            </div>
+
+            <div class="input-confirmar-senha">
+                <label for="confirmar-senha">Confirmar Senha:</label>
+                <input type="password" id="confirmar-senha" name="confirmar_senha" placeholder="Repita sua senha" minlength="6" required>
+            </div>
+
+            <div class="termos-container">
+                <p>
+                    <a href="#" id="abrir-termos">Termos de política e privacidade</a>
+                </p>
+
+                <div class="opcoes-termos">
+                    <div class="opcao">
+                        <input type="radio" id="aceito" name="termos" value="aceito" required>
+                        <label for="aceito">Li e aceito</label>
+                    </div>
+
+                    <div class="opcao">
+                        <input type="radio" id="discordo" name="termos" value="discordo">
+                        <label for="discordo">Li e discordo</label>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit">Criar Conta</button>
+        </form>
+
+        <p class="link-login">Já tem uma conta? <a href="login.html">Entrar</a></p>
+    </main>
+
+    <dialog id="modal-termos">
+        <h2>Termos de Política e Privacidade</h2>
+        <p>POLÍTICA DE PRIVACIDADE E TERMOS DE CONSENTIMENTO — SENOMORA
+Última atualização: 06 de novembro de 2026
+Bem-vindo ao SeNomora! A sua privacidade e a segurança dos seus dados são prioridades fundamentais para nós. Esta Política de Privacidade explica como coletamos, usamos, compartilhamos e protegemos suas informações pessoais quando você utiliza nosso aplicativo e serviços relacionados.
+Ao criar uma conta ou utilizar o SeNomora, você declara estar ciente e concordar integralmente com as práticas descritas neste documento, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).
+1. Dados que Coletamos
+Para proporcionar a melhor experiência de conexão e busca de pares, coletamos as seguintes categorias de informações:
+Dados de Cadastro: Nome, e-mail, número de telefone, data de nascimento, gênero e senha.
+Perfil e Dados Sensíveis (Fornecidos Voluntariamente): Fotos, bio/descrição pessoal, orientação sexual, preferências de busca (gênero e faixa etária de interesse), interesses pessoais, profissão e altura.
+Dados de Localização: Geolocalização precisa e aproximada do seu dispositivo (coletada em tempo real enquanto o app estiver em uso ou em segundo plano, caso você autorize), necessária para mostrar perfis próximos a você.
+Mensagens e Conteúdo do Chat: Mensagens de texto, fotos e áudios enviados através da ferramenta de bate-papo do aplicativo.
+Dados de Uso e Dispositivo: Endereço IP, ID do dispositivo, modelo, sistema operacional, registros de acesso, horário de acesso e interações no app (curtidas, descurtidas, matches e bloqueios).
+Dados de Pagamento: Informações sobre compras efetuadas no aplicativo (como assinaturas premium), processadas por intermediadores de pagamento seguros (Google Play Store, Apple App Store, etc.).
+2. Finalidade do Tratamento dos Dados
+Seus dados são utilizados para:
+Exibição de Perfis e Matching: Sugerir perfis compatíveis no SeNomora com base em sua localização, preferências e interesses.
+Operação do App: Permitir a criação de conta, login, troca de mensagens no chat e gerenciamento de assinaturas.
+Segurança e Prevenção contra Fraudes: Verificar a identidade dos usuários, identificar contas falsas (fakes), combater assédios, conteúdos impróprios ou comportamentos nocivos.
+Aprimoramento do Serviço: Analisar estatísticas de uso para melhorar as funcionalidades do app e criar novos recursos.
+Comunicação: Enviar notificações push sobre novos matches, mensagens recebidas, atualizações do SeNomora e ofertas promocionais.
+3. Compartilhamento de Informações
+Com outros Usuários: Suas informações de perfil público (fotos, primeiro nome, idade, bio, distância aproximada e interesses) ficam visíveis para outros usuários do SeNomora.
+Provedores de Serviços: Compartilhamos dados estritamente necessários com fornecedores de hospedagem em nuvem, serviços de autenticação, análise de dados e suporte ao cliente.
+Autoridades e Cumprimento Legal: Podemos divulgar dados pessoais ou registros de bate-papo caso seja exigido por ordem judicial, autoridades policiais ou em cumprimento de obrigações legais.
+Não Vendemos seus Dados: O SeNomora não vende nem aluga suas informações pessoais para terceiros para fins de marketing direto.
+4. Regras de Privacidade e Conduta do Usuário
+Ao utilizar o SeNomora, você concorda em respeitar a privacidade e os direitos dos outros usuários:
+Proteção de Conversas Privadas: É estritamente proibido capturar imagens (screenshots), gravar telas ou divulgar conversas, fotos privadas ou dados de outros usuários fora da plataforma sem autorização expressa do titular.
+Proibição de Farsas (Fakes): Você não deve criar perfis utilizando a identidade, fotos ou informações de outra pessoa.
+Proibição de Comportamento Nocivo: É proibido enviar conteúdo abusivo, discurso de ódio, assédio, pornografia não solicitada, spam ou links maliciosos no chat.
+Sua Responsabilidade: O que você compartilha em seu perfil público é de sua inteira responsabilidade. Evite divulgar informações extremamente sensíveis (como endereço residencial exato, documentos ou dados bancários) em sua bio ou no chat.
+Violações destas regras podem resultar na suspensão imediata ou no banimento definitivo da sua conta no SeNomora, sem prejuízo de medidas legais cabíveis.
+5. Armazenamento e Retenção de Dados
+Seus dados são mantidos enquanto sua conta no SeNomora estiver ativa ou conforme necessário para prestar os serviços.
+Se você optar por excluir sua conta nas configurações do aplicativo, seus dados de perfil, matches e mensagens serão apagados ou anonimizados permanentemente do nosso banco de dados ativo dentro de até 30 dias.
+Algumas informações podem ser retidas por prazos superiores exclusivamente para cumprimento de obrigações legais (como registros de acesso exigidos pelo Marco Civil da Internet) ou defesa em processos judiciais.
+6. Seus Direitos (LGPD)
+Conforme a legislação aplicável, você possui o direito de:
+Acessar, corrigir ou atualizar seus dados diretamente nas configurações do seu perfil no SeNomora.
+Revogar permissões de geolocalização ou notificações push a qualquer momento nas configurações do seu celular.
+Solicitar a exclusão definitiva da sua conta e de todos os seus dados.
+Solicitar esclarecimentos sobre como seus dados são tratados entrando em contato com nosso encarregado.
+7. Contato e Encarregado de Dados (DPO)
+Em caso de dúvidas sobre esta política, denúncias de violação de privacidade ou exercício de direitos:
+Encarregado de Proteção de Dados (DPO): [Nome do Responsável ou Equipe de Privacidade do SeNomora]
+E-mail de Suporte/Privacidade: [privacidade@senomora.com] (ou seu e-mail de contato oficial)
+8. Termo de Aceite e Consentimento (Regras de Concordância)
+Ao clicar no botão "Concordo e Criar Conta", ao marcar a caixa de seleção [ X ] durante o cadastro ou ao continuar navegando no SeNomora, você confirma expressamente que:
+Tem pelo menos 18 anos de idade (ou a idade legal mínima em seu país).
+Leu, compreendeu e aceita integralmente todos os termos desta Política de Privacidade.
+Consente expressamente com a coleta e o tratamento de seus dados sensíveis (como fotos, orientação sexual e preferências) necessários para o funcionamento e pareamento de perfis no aplicativo SeNomora.
+Consente com a coleta e o processamento de seus dados de localização em tempo real para identificação de usuários próximos.
+Compromete-se a respeitar as Regras de Privacidade e Conduta do aplicativo, não divulgando informações ou conteúdos de terceiros sem autorização.
+Se você não concordar com estes termos ou com o tratamento dos seus dados, você não deve criar uma conta nem utilizar os serviços do SeNomora. </p>
+        <button type="button" id="fechar-termos">Fechar</button>
+    </dialog>
+
+    <dialog id="modal-codigo">
+        <h2>Confirme seu e-mail</h2>
+        <p>Digite o código de 6 dígitos enviado para <strong id="email-destino"></strong>:</p>
+
+        <form id="form-codigo">
+            <div class="input-codigo">
+                <label for="codigo-otp">Código de 6 dígitos</label>
+                <input type="text" id="codigo-otp" name="codigo" placeholder="000000" maxlength="6" pattern="\d{6}" inputmode="numeric" required>
+            </div>
+
+            <div class="botoes-modal">
+                <button type="button" id="fechar-codigo">Cancelar</button>
+                <button type="submit" class="btn-confirmar">Confirmar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="./scripts.js"></script>
+</body>
+</html>
