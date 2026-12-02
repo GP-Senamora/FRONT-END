@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senamora - Unidade SENAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="unidade-container">
+
+        <header class="topo-etapa">
+            <a href="perguntas.html" class="btn-seta">
+                <img src="seta-voltar.png" alt="Voltar">
+            </a>
+            <div class="logo-topo">
+                <img src="logo-senamora.png" alt="Logo Senamora">
+            </div>
+        </header>
+
+        <div class="progresso-info">
+            <span>ETAPA 2 de 5 — Continue, está indo muito bem!</span>
+            <div class="barra-progresso">
+                <div class="progresso-atual" style="width: 28%;"></div>
+            </div>
+        </div>
+
+        <h1>Qual é a sua unidade do SENAI?</h1>
+
+        <form id="form-unidade">
+            <div class="input-unidade">
+                <label for="select-unidade">Unidade</label>
+                <select id="select-unidade" name="unidade">
+                    <option value="">Selecione sua unidade</option>
+                    <option value="Senai Suíço-Brasileira">Senai Suíço-Brasileira</option>
+                    <option value="Senai Conde José Vicente de Azevedo">Senai Ari Torres</option>
+                    <option value="Senai Roberto Simonsen">Senai Roberto Simonsen</option>
+                    <option value="Senai Armando de Arruda Pereira">Senai Armando de Arruda Pereira</option>
+                    <option value="Senai Mariano Ferraz">Senai Mariano Ferraz</option>
+                    <option value="Senai Conde José Vicente de Azevedo">Senai Conde José Vicente de Azevedo</option>
+                </select>
+            </div>
+
+            <div class="nao-achou">
+                <a href="#" id="abrir-nao-encontrada">Não achou sua unidade?</a>
+            </div>
+
+            <button type="submit" class="btn-proximo">Próximo</button>
+        </form>
+    </main>
+
+ 
+    <dialog id="modal-nao-encontrada">
+        <div class="logo-topo">
+            <img src="logo-senamora.png" alt="Logo Senamora">
+        </div>
+
+        <h2>Unidade não encontrada</h2>
+        <p class="subtitulo-modal">Digite sua unidade e faremos uma solicitação</p>
+
+        <form id="form-sugestao-unidade">
+            <div class="input-sugestao">
+                <label for="texto-nova-unidade">Unidade</label>
+                <textarea id="texto-nova-unidade" rows="4" placeholder="Escreva sua unidade aqui..."></textarea>
+            </div>
+
+            <p id="mensagem-obrigado" class="msg-confirmacao" style="display: none;">
+                Obrigado! Enviamos a sugestão para a nossa equipe. Vamos cadastrar a sua unidade no sistema em até 24 horas e te avisaremos por e-mail para você continuar seu cadastro!
+            </p>
+
+            <button type="submit" id="btn-enviar-sugestao" class="btn-proximo">Enviar sugestão</button>
+        </form>
+
+        <div class="voltar-inicio-modal">
+            <a href="index.html" id="btn-voltar-inicio-unidade" class="btn-voltar-borda">Voltar ao início</a>
+        </div>
+    </dialog>
+
+    <script src="perguntas.js"></script>
+</body>
+</html>

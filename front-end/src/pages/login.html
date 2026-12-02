@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login de usuário na plataforma Senamora">
+    <meta name="author" content="Julia Karol - VaiNaFe">
+
+    <title>Senamora - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="login-container">
+        <h1>Login</h1>
+
+        <form action="/login" method="post" id="form-login">
+            <div class="input-email">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu email" required>
+            </div>
+
+            <div class="input-senha">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+            </div>
+
+            <div class="esqueceu-senha">
+                <a href="#" id="abrir-esqueceu">Esqueceu a senha?</a>
+            </div>
+
+            <div class="divisor">
+                <span>ou</span>
+            </div>
+
+            <div class="botoes-acao">
+                <a href="index.html" class="btn-voltar">Voltar</a>
+                <button type="submit" class="btn-avancar">Avançar</button>
+            </div>
+        </form>
+    </main>
+
+    <dialog id="modal-esqueceu">
+        <h2>Esqueceu sua senha?</h2>
+        
+        <form id="form-esqueceu">
+            <div class="input-email">
+                <label for="email-recuperacao">Email</label>
+                <input type="email" id="email-recuperacao" name="email" placeholder="Digite aqui seu email" required>
+                <small class="texto-ajuda">Enviaremos um código de 6 dígitos para a recuperação da sua senha.</small>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+        </form>
+
+        <p class="voltar-login">
+            Voltar a <a href="#" id="fechar-esqueceu">login</a>
+        </p>
+    </dialog>
+
+    <dialog id="modal-codigo">
+        <h2>Confirme seu e-mail</h2>
+        <p>Digite o código de 6 dígitos enviado para <strong id="email-destino"></strong>:</p>
+
+        <form id="form-codigo">
+            <div class="input-codigo">
+                <label for="codigo-otp">Código de 6 dígitos</label>
+                <input type="text" id="codigo-otp" name="codigo" placeholder="000000" maxlength="6" pattern="\d{6}" inputmode="numeric" required>
+            </div>
+
+            <div class="botoes-modal">
+                <button type="button" id="fechar-codigo">Cancelar</button>
+                <button type="submit" class="btn-confirmar">Confirmar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="./scripts.js"></script>
+</body>
+</html>
