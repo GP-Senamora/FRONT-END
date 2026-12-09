@@ -1,0 +1,26 @@
+:root {
+  --font-display: "Retolina", Georgia, serif;
+  --font-body: "Alexandria", Arial, sans-serif;
+
+  --color-blue: #426b9b;
+  --color-blue-dark: #31577f;
+  --color-lilac: #8050c5;
+  --color-purple: #4a08bd;
+  --color-pink: #d44e9c;
+  --color-orange: #e46b32;
+  --color-amber: #e5a51f;
+  --color-yellow: #f2cf58;
+  --color-cream: #fff4d7;
+  --color-white: #ffffff;
+  --color-ink: #241b25;
+  --color-muted: #725c65;
+  --color-border: rgba(255, 255, 255, .72);
+  --gradient-auth: linear-gradient(112deg, #9ab2bd 0%, #8050c5 48%, #ed713d 100%);
+  --gradient-gold: linear-gradient(155deg, #e67b30 0%, #f0c64c 52%, #4b0cbd 100%);
+  --gradient-social: linear-gradient(160deg, #e1a13e 0%, #d98b3d 35%, #8650c5 72%, #4b0cbd 100%);
+  --gradient-chat: linear-gradient(155deg, #c86b21 0%, #e6a83a 42%, #4b0cbd 100%);
+  --nav-blue: #416b9c;
+  --shadow-soft: 0 12px 35px rgba(45, 20, 75, .16);
+  --radius-card: 18px;
+  --radius-field: 11px;
+}

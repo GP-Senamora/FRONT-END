@@ -1,0 +1,131 @@
+@import url("../../styles/variables.css");
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--gradient-auth);
+    font-family: var(--font-body);
+    color: white;
+    display: grid;
+    place-items: center;
+    padding: 24px
+}
+
+.auth-card {
+    width: min(430px, 100%);
+    padding: 30px 26px;
+    background: rgba(255, 255, 255, .08);
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 20px;
+    box-shadow: var(--shadow-soft)
+}
+
+h1 {
+    font: 2.25rem var(--font-display);
+    margin: 0 0 12px
+}
+
+.subtitle {
+    font-size: .8rem;
+    opacity: .9;
+    margin: 0 0 24px
+}
+
+.field {
+    display: grid;
+    gap: 7px;
+    margin: 14px 0
+}
+
+.field label {
+    font-size: .83rem
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-field);
+    background: rgba(255, 255, 255, .12);
+    color: white;
+    outline: none;
+    font: .82rem var(--font-body)
+}
+
+.field input::placeholder {
+    color: rgba(255, 255, 255, .85)
+}
+
+.field select option {
+    color: #222
+}
+
+.row-fields {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px
+}
+
+.checks {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: .7rem;
+    margin: 16px 0
+}
+
+button,
+.primary {
+    border: 0;
+    background: var(--color-blue);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font: .9rem var(--font-body);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block
+}
+
+.primary {
+    width: 100%;
+    text-align: center
+}
+
+.links {
+    text-align: center;
+    font-size: .7rem;
+    margin-top: 18px
+}
+
+.links a {
+    color: #fff;
+    text-decoration: underline
+}
+
+[data-feedback] {
+    font-size: .8rem;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, .18);
+    margin: 10px 0
+}
+
+[hidden] {
+    display: none !important
+}
+
+@media(max-width:420px) {
+    .auth-card {
+        padding: 24px 18px
+    }
+
+    .row-fields {
+        grid-template-columns: 1fr
+    }
+}
