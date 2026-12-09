@@ -1,0 +1,1 @@
+document.querySelector("#forgot-form").addEventListener("submit",e=>{e.preventDefault();showMessage("A solicitação visual está pronta, mas o backend atual ainda não possui endpoint de envio de recuperação por email.","info");});

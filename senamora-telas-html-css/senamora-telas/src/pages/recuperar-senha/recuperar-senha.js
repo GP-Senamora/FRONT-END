@@ -1,0 +1,1 @@
+document.querySelector("#reset-form").addEventListener("submit",e=>{e.preventDefault();const a=document.querySelector("#senha").value,b=document.querySelector("#confirmar").value;if(a!==b)return showMessage("As senhas não conferem.","error");showMessage("A tela está pronta. O backend atual não expõe endpoint de redefinição por token.","info");});

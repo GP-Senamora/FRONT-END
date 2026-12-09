@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadastro | Senamora</title>
+  <link rel="stylesheet" href="cadastro.css">
+  <script defer src="../../scripts/api.js"></script>
+  <script defer src="cadastro.js"></script>
+</head>
+
+<body>
+
+  <main class="auth-card">
+    <h1>Cadastre-se</h1>
+    <p class="subtitle">Crie sua conta no Senamora</p>
+    <div data-feedback hidden></div>
+    <form id="register-form">
+      <div class="field"><label for="nome">Nome completo</label><input id="nome" name="nome"
+          placeholder="Digite seu nome completo" required></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email"
+          placeholder="Digite seu email" required></div>
+      <div class="field"><label for="nascimento">Data de nascimento</label><input id="nascimento" name="dataNascimento"
+          type="date" required></div>
+      <div class="field"><label for="senha">Senha</label><input id="senha" name="senha" type="password"
+          placeholder="Digite sua senha" required minlength="8"></div>
+      <div class="row-fields">
+        <div class="field"><label for="cidade">Cidade</label><input id="cidade" name="cidade" placeholder="São Paulo">
+        </div>
+        <div class="field"><label for="uf">UF</label><input id="uf" name="uf" maxlength="2" placeholder="SP"></div>
+      </div>
+      <div class="field"><label for="genero">Gênero</label><input id="genero" name="genero"
+          placeholder="Digite seu gênero"></div>
+      <div class="field"><label for="unidade">Unidade SENAI</label><input id="unidade" name="unidadeSenai"
+          placeholder="Selecione ou digite"></div>
+      <div class="checks"><label><input type="checkbox" required> Li e aceito</label><label><input type="checkbox"
+            required> Li e concordo</label></div>
+      <button class="primary" type="submit">Cadastrar-se</button>
+    </form>
+    <div class="links">Já tem cadastro? <a href="../login/login.html">Entrar</a>
+      <p><a href="../../index.html">Voltar</a></p>
+    </div>
+  </main>
+
+</body>
+
+</html>

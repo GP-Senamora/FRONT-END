@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Configurações | Senamora</title>
+  <link rel="stylesheet" href="configuracoes.css">
+  <script defer src="../../scripts/api.js"></script>
+  <script defer src="configuracoes.js"></script>
+</head>
+<body>
+
+<main class="page"><h1>Configurações</h1><div data-feedback hidden></div>
+<nav class="settings-list"><a href="../editar-perfil/editar-perfil.html">Editar perfil　›</a><a href="../alterar-senha/alterar-senha.html" onclick="return false">Alterar senha　›</a><a href="../meus-matches/meus-matches.html">Meus matches　›</a></nav>
+<section class="panel"><h3>Preferências</h3><div class="field"><label>Interesses</label><select id="pref-interest"><option value="">Todos</option></select></div><div class="age-row"><div class="field"><label>Idade mínima</label><input id="min-age" type="number" min="18" value="18"></div><div class="field"><label>Idade máxima</label><input id="max-age" type="number" min="18" value="99"></div></div><button class="btn" id="save-pref">Salvar preferências</button></section>
+<div class="account-actions"><button class="btn" id="logout">Sair da conta</button><button class="delete" id="delete-account">Excluir conta</button></div></main><nav class="bottom-nav"><a href="../perfil/perfil.html">⌂</a><a href="../meus-matches/meus-matches.html">♡</a></nav>
+
+</body></html>
